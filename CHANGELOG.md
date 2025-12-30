@@ -1,5 +1,11 @@
 # kilo-code
 
+## 4.141.1
+
+### Patch Changes
+
+- [#4725](https://github.com/Kilo-Org/kilocode/pull/4725) [`2dcce20`](https://github.com/Kilo-Org/kilocode/commit/2dcce2020b645b8c839a763d4ec97a03f8811aef) Thanks [@marius-kilocode](https://github.com/marius-kilocode)! - Prevent empty checkpoints from being created on every tool use
+
 ## 4.141.0
 
 ### Minor Changes
